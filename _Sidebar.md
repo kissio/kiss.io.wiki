@@ -2,8 +2,6 @@
 
 <h1 align="center">OFFICIAL WIKI</p>
 
-***
-
 ### Getting Started
 * Installing
 * Writing First Skeleton
