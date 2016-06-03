@@ -19,7 +19,7 @@
 * Namespace Related Routers
 
 ### Advanced Users
-* Using Custom `EventEmitter`
+* Using Custom `EventEmitter` Module
 * Authentication
 * Security
 * Scalability
