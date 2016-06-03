@@ -1,4 +1,4 @@
-[![kiss.io](https://avatars1.githubusercontent.com/u/19560359?v=3&s=50)](https://github.com/kissio/kiss.io/wiki)
+[![kiss.io](https://avatars1.githubusercontent.com/u/19560359?v=3&s=120)](https://github.com/kissio/kiss.io/wiki)
 
 ### Getting Started
 * Installing
