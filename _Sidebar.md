@@ -1,6 +1,8 @@
 [![kiss.io](https://avatars1.githubusercontent.com/u/19560359?v=3&s=200)](https://github.com/kissio/kiss.io/wiki)
 
-# OFFICIAL WIKI
+<h3 align="center">OFFICIAL WIKI</p>
+
+***
 
 ### Getting Started
 * Installing
