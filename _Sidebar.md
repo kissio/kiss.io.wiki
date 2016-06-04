@@ -1,6 +1,6 @@
 [![kiss.io](https://avatars1.githubusercontent.com/u/19560359?v=3&s=200)](https://github.com/kissio/kiss.io/wiki)
 
-<h1 align="center">OFFICIAL WIKI</p>
+<h1 align="center"><a href="https://github.com/kissio/kiss.io/wiki">OFFICIAL WIKI</a></h1>
 
 ### Philosophy
 * Why kiss.io
