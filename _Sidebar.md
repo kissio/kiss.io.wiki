@@ -2,13 +2,18 @@
 
 <h1 align="center">OFFICIAL WIKI</p>
 
+### Philosophy
+* Why kiss.io
+* What is kiss.io
+* kiss.io vs socket.io
+
 ### Getting Started
 * Installing
 * Writing First Skeleton
 
 ### Server
 * Creating a New Server
-* New Server Vs. Global (Singleton) Server
+* New Server vs. Global (Singleton) Server
 * Attaching http/https Apps
 
 ### Namespaces
@@ -23,7 +28,3 @@
 * Authentication
 * Security
 * Scalability
-
-### Philosophy
-* Why kiss.io
-* What is kiss.io
