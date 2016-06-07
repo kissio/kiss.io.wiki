@@ -2,11 +2,6 @@
 
 <h1 align="center"><a href="https://github.com/kissio/kiss.io/wiki">OFFICIAL WIKI</a></h1>
 
-### Philosophy
-* Why kiss.io
-* What is kiss.io
-* kiss.io vs socket.io
-
 ### Getting Started
 * Installing
 * Components
@@ -34,3 +29,8 @@
 * Authentication
 * Security
 * Scalability
+
+### Philosophy
+* Why kiss.io
+* What is kiss.io
+* kiss.io vs socket.io
