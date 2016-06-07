@@ -6,11 +6,11 @@
 * Installing
 * Components
 * 'Hello World'
-* Understanding the **kiss.io** Style
+* Understanding the **kiss.io** way
 
 ### Server
 * Creating a New Server
-* New Server vs. Global (Singleton) Server
+* New Server vs. Global Server
 * Attaching http/https Apps
 
 ### Namespaces
