@@ -5,7 +5,8 @@
 ### Getting Started
 * Installing
 * Components
-* Writing First Skeleton
+* 'Hello World'
+* Understanding The **kiss.io** Style
 
 ### Server
 * Creating a New Server
