@@ -6,7 +6,7 @@
 * Installing
 * Components
 * 'Hello World'
-* Understanding The **kiss.io** Style
+* Understanding the **kiss.io** Style
 
 ### Server
 * Creating a New Server
