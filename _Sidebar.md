@@ -5,7 +5,7 @@
 ### Getting Started
 * Installing
 * Components
-* 'Hello World'
+* 'Hello World' App
 * Understanding the **kiss.io** way
 
 ### Server
