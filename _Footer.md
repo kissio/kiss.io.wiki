@@ -1,1 +1,1 @@
-MIT Licensed
+**kiss.io** IS OPEN-SOURCED [MIT](https://github.com/kissio/kiss.io/blob/master/LICENSE) LICENSED; AND MAINTAINED BY [CONTRIBUTERS](https://github.com/kissio/kiss.io/graphs/contributors).
