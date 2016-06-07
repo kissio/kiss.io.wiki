@@ -9,6 +9,7 @@
 
 ### Getting Started
 * Installing
+* Components
 * Writing First Skeleton
 
 ### Server
@@ -22,6 +23,11 @@
 ### Router
 * Stand-alone Routers
 * Namespace Related Routers
+
+### Plugin
+* `Plugin` Interface
+* Plugging-in a `Plugin`
+* Writing Custom Plugins
 
 ### Advanced Users
 * Using Custom `EventEmitter` Module
