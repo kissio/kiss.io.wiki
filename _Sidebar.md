@@ -32,6 +32,6 @@
 * Scalability
 
 ### Philosophy
-* Why kiss.io
+* [Why kiss.io](https://github.com/kissio/kiss.io/wiki/Why-kiss.io)
 * What is kiss.io
 * kiss.io vs socket.io
