@@ -13,7 +13,7 @@
 * New Server vs. Global Server
 * Attaching http/https Apps
 
-### Namespaces
+### Namespace
 * Mounting Namespace on Server
 
 ### Socket
