@@ -16,6 +16,9 @@
 ### Namespaces
 * Mounting Namespace on Server
 
+### Socket
+* 'Built-in' Events
+
 ### Router
 * Stand-alone Routers
 * Namespace Related Routers
