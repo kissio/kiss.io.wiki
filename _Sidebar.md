@@ -14,7 +14,7 @@
 * Attaching http/https Apps
 
 ### Namespace
-* Mounting Namespace on Server
+* Mounting a Namespace on Server
 
 ### Socket
 * 'Built-in' Events
