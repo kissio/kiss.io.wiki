@@ -102,6 +102,75 @@ Regardless of if `origins` is given or not -- returns `Server.opts.origins`.
 > console.log(io.origins()); // prints '*:*'.
 > ```
 
+#### Server.attach(srv:`http.Server|Function`[, opts:`Object`]) : {`Server` self} [chainable], 
+#### Server.attachHttp(srv:`http.Server|Function`[, opts:`Object`]) : {`Server` self} [chainable]
+Attaches a HTTP server to the `Server`, to be used as a transport layer for the clients to connect to.  
+
+If `Server.attach` is called while there's already a HTTP server attached to the `Server`, the server will close and destroy the old HTTP server and start a new one as provided.
+
+`Server.attach` can accept both `http.Server` and express instances.
+
+> ```javascript
+> var io = new kiss();
+> var app = express();
+> 
+> // [code...]
+>
+> io
+> .attach(app)
+> .listen(process.env.PORT);
+> ```
+
+#### Server.listen(path:`String`[, callback:`Function`]) : {`Server` self} [chainable]
+Shortcut to `Server.httpServer.listen(path, callback)`.  
+If `Server.listen` is called before `Server.attach` - a default basic `http.Server` will be initiated for you.  
+
+For more info read the [Node.js http docs](https://nodejs.org/api/http.html#http_server_listen_path_callback).
+
+#### Server.listen(port:`Number`[, hostname:`String`][, backlog:`Number`][, callback:`Function`]) : {`Server` self} [chainable]
+Shortcut to `Server.httpServer.listen(port, hostname, backlog, callback)`.  
+If `Server.listen` is called before `Server.attach` - a default basic `http.Server` will be initiated for you.  
+
+For more info read the [Node.js http docs](https://nodejs.org/api/http.html#http_server_listen_port_hostname_backlog_callback).
+
+#### Server.close() : None
+Closes `Server.httpServer` connection, shuts-down sockets (see `kiss.io:Socket`) and destroys `Server.httpServer` instance.
+
+#### Server.of(name:`String`[, opts:`Object`]) : {`Namespace`},
+#### Server.namespace(name:`String`[, opts:`Object`]) : {`Namespace`}
+Targets (by returning) existing/newly-created namespace which is mounted on the server.
+
+If the namespace doesn't exists -- creates a new one with the parameters provided.  
+See [`Namespace.Namespace`]().
+
+> ```javascript
+> var io = new kiss();
+> var main = io.namespace('/');
+> 
+> // [code...]
+> 
+> io
+> .listen(process.env.PORT);
+> ```
+
+#### Server.use([name:`String`, ]nsp:`Namespace`) : {`Server` self} [chainable],
+#### Server.mount([name:`String`, ]nsp:`Namespace`) : {`Server` self} [chainable]
+Mounts a namespace instance on the server.
+
+**param `name`**: if provided, overrides the given nsp name.  
+**param `nsp`**: the namespace instance to mount on the server.
+
+> ```javascript
+> var io = new kiss();
+> var main = kiss.Namespace('/');
+> 
+> // [code...]
+> 
+> io
+> .mount(main)
+> .listen(process.env.PORT);
+```
+
 ---
 
 > * **author**: Amit Evron  
