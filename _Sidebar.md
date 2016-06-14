@@ -10,8 +10,8 @@
 
 ### [Server](https://github.com/kissio/kiss.io/wiki/kiss.io:Server-API)
 * Creating a New Server
-* [New Server vs. Global Server](https://github.com/kissio/kiss.io/wiki/kiss.io:Server-API#new-server-vs-global-server)
-* [Attaching HTTP/S Apps](https://github.com/kissio/kiss.io/wiki/kiss.io:Server-API#serverattachsrvhttpserverfunction-optsobject--server-self-chainable)
+* [New `Server` vs. Global `Server`](https://github.com/kissio/kiss.io/wiki/kiss.io:Server-API#new-server-vs-global-server)
+* [Attaching `HTTP/S` Apps](https://github.com/kissio/kiss.io/wiki/kiss.io:Server-API#serverattachsrvhttpserverfunction-optsobject--server-self-chainable)
 
 ### Namespace
 * Mounting a Namespace on a Server
