@@ -10,6 +10,7 @@
 
 ### [Server](https://github.com/kissio/kiss.io/wiki/kiss.io:Server-API)
 * Creating a New Server
+* [The Config-Options Object](https://github.com/kissio/kiss.io/wiki/kiss.io:Server-Special-Options-Object)
 * [New `Server` vs. Global `Server`](https://github.com/kissio/kiss.io/wiki/kiss.io:Server-API#new-server-vs-global-server)
 * [Attaching `HTTP/S` Apps](https://github.com/kissio/kiss.io/wiki/kiss.io:Server-API#serverattachsrvhttpserverfunction-optsobject--server-self-chainable)
 
