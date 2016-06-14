@@ -15,7 +15,7 @@
 * [Attaching `HTTP/S` Apps](https://github.com/kissio/kiss.io/wiki/kiss.io:Server-API#serverattachsrvhttpserverfunction-optsobject--server-self-chainable)
 
 ### Namespace
-* Mounting a Namespace on a Server
+* [Mounting a Namespace on a Server](https://github.com/kissio/kiss.io/wiki/kiss.io:Server-API#serverusenamestring-nspnamespace--server-self-chainable)
 
 ### Socket
 * 'Built-in' Events
