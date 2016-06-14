@@ -7,6 +7,8 @@ It is essentially the driver that connects engine.io together with the Clients a
 Server is the front-end which the clients use when wanting to interact with the real-time i/o.  
 It handles new clients, checks requests, creates and handles front-end http servers, manipulate namespaces and contains some more features the assist you as much as possible to create the most ideal server for your needs.
 
+#### New `Server` vs Global `Server`
+
 An application can initiate multiple Servers for different purposes, and it's okay. **kiss.io** makes it easier for the programmer to both initiate new Servers and to use a singleton, globally-accessible Server:
 * If used **without** the `new` keyword, `Server` call will return a `Server` singleton, which is globally accessible throughout the app by requiring kiss.io.
 * Else, if used **with** the `new` keyword -- it returns a new instance of `Server`.
