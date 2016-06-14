@@ -3,7 +3,7 @@
 <h1 align="center"><a href="https://github.com/kissio/kiss.io/wiki">OFFICIAL WIKI</a></h1>
 
 ### Getting Started
-* Installing
+* [Installing](https://github.com/kissio/kiss.io/wiki/Installing-kiss.io)
 * Components
 * Understanding the **kiss.io** way
 * 'Hello World' App
