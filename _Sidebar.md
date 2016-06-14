@@ -8,7 +8,7 @@
 * Understanding the **kiss.io** way
 * 'Hello World' App
 
-### Server
+### [Server](https://github.com/kissio/kiss.io/wiki/kiss.io:Server-API)
 * Creating a New Server
 * New Server vs. Global Server
 * Attaching http/https Apps
