@@ -1,6 +1,6 @@
 # Installing kiss.io
 
-In order to install kiss.io, you have to make sure first that you have Node.js v5.7.0 or above AND npm v3.6.0 or above installed on your computer.
+In order to install kiss.io, you have to make sure first that you have Node.js v4.0 or above AND npm v2.14.2 or above installed on your computer.
 
 **You can check it by running the following commands in your cmd:**  
 ```bash
@@ -8,10 +8,10 @@ $ node -v
 $ npm -v
 ```
 
-Should print
+Minimal requirements should print
 ```bash
-v5.7.0
-3.6.0
+v4.0.0
+2.14.12
 ```
 
 **If you don't have Node.js/npm installed**, go to the [Node.js foundation website](https://nodejs.org) and choose the right download-wizard suitable for you (it will also install npm for you).
