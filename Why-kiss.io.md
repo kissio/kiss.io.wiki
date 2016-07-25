@@ -24,7 +24,7 @@ socket.io delivers GREAT performance and AWESOME results, but it lacks ease and 
 */rant*
 
 ## why not primus, sockjs, socketcluster, etc?
-Simply - socket.io is currently the best choice and my favorite option for a realtime framework. You're free to use what ever suits you best.
+Simply - socket.io is currently the best choice and my favorite option for a realtime framework. You're free to use whatever suits you best.
 
 ## okay, how?
 This is a fork of the socket.io v1.4.6 repository and was not made to replace it or fully rewrite it, but only to extend and enhance it.
